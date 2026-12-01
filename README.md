@@ -95,8 +95,30 @@ The additional column preserves the original marital status values.
 
 ## Conclusion
 
-The customer dataset was successfully cleaned and validated without losing any customer records. The resulting dataset contains no missing values, duplicate records, or invalid dates and is ready for further exploratory data analysis and customer segmentation.
+The customer dataset was successfully cleaned and validated without losing any customer records. The resulting dataset contains no missing values, duplicate records, or invalid dates and is ready for further exploratory data 
+analysis and customer segmentation.
 
 ## Learning Outcomes
 
 Through this task, I gained practical experience in data exploration, missing value treatment, duplicate detection, categorical standardization, outlier investigation, and data quality validation.
+## Screenshots and Execution Evidence
+
+### 1. Original Dataset Preview
+
+![Dataset Preview](dataset_preview.png)
+
+### 2. Missing Values Before Cleaning
+
+![Missing Values](missing_values.png)
+
+### 3. Duplicate Detection
+
+![Duplicate Check](duplicate_check.png)
+
+### 4. Missing Value Treatment
+
+![Missing Value Treatment](missing_value_treatment.png)
+
+### 5. Final Data Quality Report
+
+![Final Quality Report](final_quality_report.png)
