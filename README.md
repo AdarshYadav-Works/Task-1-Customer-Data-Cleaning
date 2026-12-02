@@ -1,4 +1,4 @@
-# Task 1 – Customer Data Cleaning and Preprocessing
+#  Customer Data Cleaning and Preprocessing
 
 ## Project Overview
 
